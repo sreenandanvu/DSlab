@@ -3,12 +3,10 @@
 void prims(int n, int graph[n][n], int source)
 {
     int visited[n];
-    int parent[n];
     int total = 0;
     for(int i = 0; i < n; i++)
     {
         visited[i] = 0;
-        parent[i] = -1;
     }
     visited[source] = 1;
     printf("Minimum Spanning Tree:\n");
